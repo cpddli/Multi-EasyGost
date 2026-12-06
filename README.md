@@ -8,7 +8,7 @@
 ## 脚本
 ## 快速开始
 
-**Linux / macOS**
+**Linux**
 ```bash
 wget --no-check-certificate -O gost.sh https://raw.githubusercontent.com/cpddli/Multi-EasyGost/master/gost.sh && chmod +x gost.sh && ./gost.sh
 ```
