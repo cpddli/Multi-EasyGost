@@ -5,15 +5,13 @@
 2. 感谢 @风萧萧兮易水寒 大佬的[原始脚本](https://www.fiisi.com/?p=125)
 3. 感谢 @ STSDUST 提供的EasyGost脚本（已删库），此脚本是基于其进行修改增强
 ***
-## 简介
-
-> 项目地址及帮助文档:  
-> https://github.com/KANIKIG/Multi-EasyGost
-***
 ## 脚本
+## 快速开始
 
-* 启动脚本  
-  `wget --no-check-certificate -O gost.sh https://raw.githubusercontent.com/cpddli/Multi-EasyGost/master/gost.sh && chmod +x gost.sh && ./gost.sh`  
+**Linux / macOS**
+```bash
+wget --no-check-certificate -O gost.sh https://raw.githubusercontent.com/cpddli/Multi-EasyGost/master/gost.sh && chmod +x gost.sh && ./gost.sh
+```
 * 再次运行本脚本只需要输入`./gost.sh`回车即可  
 
 > 注：由于 gost v2.11.2 功能稳定，此脚本将一直采用该版本，后续不再跟随官方更新
